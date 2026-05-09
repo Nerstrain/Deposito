@@ -30,6 +30,8 @@ public class Main {
 
         System.out.println(
                 "El saldo actual es " + saldoActual);
+        
+        System.out.println("Programa de gestión bancaria");
     }
 
     private static void operaciones(CCuenta Cuenta1) {
@@ -37,5 +39,6 @@ public class Main {
         
         Cuenta1.retirar(2300);
         Cuenta1.ingresar(685);
+        
     }
 }
